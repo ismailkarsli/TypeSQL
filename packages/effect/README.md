@@ -8,7 +8,7 @@ Run [TypeSQL](https://www.npmjs.com/package/@typesql/core) queries as [Effects](
 pnpm add @typesql/core @typesql/effect effect @effect/sql-pg
 ```
 
-It needs `effect` 4.1.3 or later.
+It needs `effect` 4.2.0 or later, and `@effect/sql-pg` 4.2.0 or later on PostgreSQL.
 
 ## Usage
 

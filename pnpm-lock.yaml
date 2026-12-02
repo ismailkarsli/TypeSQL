@@ -180,14 +180,14 @@ catalogs:
       specifier: 2.6.8
       version: 2.6.8
     '@effect/sql-mysql2':
-      specifier: 4.1.5
-      version: 4.1.5
+      specifier: 4.2.0
+      version: 4.2.0
     '@effect/sql-pg':
-      specifier: 4.1.5
-      version: 4.1.5
+      specifier: 4.2.0
+      version: 4.2.0
     '@effect/sql-sqlite-node':
-      specifier: 4.1.5
-      version: 4.1.5
+      specifier: 4.2.0
+      version: 4.2.0
     '@fontsource/inter':
       specifier: 5.3.0
       version: 5.3.0
@@ -246,8 +246,8 @@ catalogs:
       specifier: 0.45.4
       version: 0.45.4
     effect:
-      specifier: 4.1.5
-      version: 4.1.5
+      specifier: 4.2.0
+      version: 4.2.0
     esbuild:
       specifier: 0.28.2
       version: 0.28.2
@@ -493,7 +493,7 @@ importers:
     devDependencies:
       effect:
         specifier: 'catalog:'
-        version: 4.1.5
+        version: 4.2.0
       tsrs:
         specifier: 'catalog:'
         version: 7.1.0-beta.tsrs3
@@ -1489,7 +1489,7 @@ importers:
     dependencies:
       '@effect/sql-mysql2':
         specifier: 'catalog:'
-        version: 4.1.5(@types/node@26.6.6)(effect@4.1.5)
+        version: 4.2.0(@types/node@26.6.6)(effect@4.2.0)
       '@typesql/core':
         specifier: workspace:*
         version: link:../../../packages/core
@@ -1498,7 +1498,7 @@ importers:
         version: link:../../../packages/effect
       effect:
         specifier: 'catalog:'
-        version: 4.1.5
+        version: 4.2.0
     devDependencies:
       '@types/node':
         specifier: 'catalog:'
@@ -1511,7 +1511,7 @@ importers:
     dependencies:
       '@effect/sql-pg':
         specifier: 'catalog:'
-        version: 4.1.5(effect@4.1.5)
+        version: 4.2.0(effect@4.2.0)
       '@typesql/core':
         specifier: workspace:*
         version: link:../../../packages/core
@@ -1520,7 +1520,7 @@ importers:
         version: link:../../../packages/effect
       effect:
         specifier: 'catalog:'
-        version: 4.1.5
+        version: 4.2.0
     devDependencies:
       '@types/node':
         specifier: 'catalog:'
@@ -1533,7 +1533,7 @@ importers:
     dependencies:
       '@effect/sql-pg':
         specifier: 'catalog:'
-        version: 4.1.5(effect@4.1.5)
+        version: 4.2.0(effect@4.2.0)
       '@typesql/core':
         specifier: workspace:*
         version: link:../../../packages/core
@@ -1542,7 +1542,7 @@ importers:
         version: link:../../../packages/effect
       effect:
         specifier: 'catalog:'
-        version: 4.1.5
+        version: 4.2.0
     devDependencies:
       '@types/node':
         specifier: 'catalog:'
@@ -1561,7 +1561,7 @@ importers:
         version: link:../../../packages/effect
       effect:
         specifier: 'catalog:'
-        version: 4.1.5
+        version: 4.2.0
     devDependencies:
       '@types/node':
         specifier: 'catalog:'
@@ -1574,7 +1574,7 @@ importers:
     dependencies:
       '@effect/sql-sqlite-node':
         specifier: 'catalog:'
-        version: 4.1.5(effect@4.1.5)
+        version: 4.2.0(effect@4.2.0)
       '@typesql/core':
         specifier: workspace:*
         version: link:../../../packages/core
@@ -1583,7 +1583,7 @@ importers:
         version: link:../../../packages/effect
       effect:
         specifier: 'catalog:'
-        version: 4.1.5
+        version: 4.2.0
     devDependencies:
       '@types/node':
         specifier: 'catalog:'
@@ -1596,7 +1596,7 @@ importers:
     dependencies:
       '@effect/sql-sqlite-node':
         specifier: 'catalog:'
-        version: 4.1.5(effect@4.1.5)
+        version: 4.2.0(effect@4.2.0)
       '@typesql/core':
         specifier: workspace:*
         version: link:../../../packages/core
@@ -1605,7 +1605,7 @@ importers:
         version: link:../../../packages/effect
       effect:
         specifier: 'catalog:'
-        version: 4.1.5
+        version: 4.2.0
     devDependencies:
       '@types/node':
         specifier: 'catalog:'
@@ -2150,7 +2150,7 @@ importers:
         version: 0.45.4(@prisma/client@7.10.1(typescript@7.1.0-beta))(@types/pg@8.23.1)(kysely@0.29.9)(mysql2@3.24.6(@types/node@26.6.6))(pg@8.23.1)(postgres@4.1.1)
       effect:
         specifier: 'catalog:'
-        version: 4.1.5
+        version: 4.2.0
       jose:
         specifier: 'catalog:'
         version: 6.2.18
@@ -4308,20 +4308,20 @@ packages:
       search-insights:
         optional: true
 
-  '@effect/sql-mysql2@4.1.5':
-    resolution: {integrity: sha512-fLjPQ5HiPT/6ZoNhEmJ5bDbOL9PAHq2ak+X7sDjHi6MqanOoNrGubHNSFbQJP+tZTu2IZZrK8KEEzqAUK/MX2g==}
+  '@effect/sql-mysql2@4.2.0':
+    resolution: {integrity: sha512-nxponoo9DYcxTuM2QysyNGYRrA8swmtp8El1Pyzx86/V5mbUSl4NBU7NPplfko1poLsbF3e4FtSb3gMYUpR7dg==}
     peerDependencies:
-      effect: ^4.1.5
+      effect: ^4.2.0
 
-  '@effect/sql-pg@4.1.5':
-    resolution: {integrity: sha512-Fs/5EmXykN4vKzWES54aRSLts0jBiQn65Y2jnGq//IX8Qj2McB7+WGYwaGNwxXUq4mXvagGWZPNMO0GefwDpQw==}
+  '@effect/sql-pg@4.2.0':
+    resolution: {integrity: sha512-NDVY4mmoD3xU2QYH7lfafWYPRkAKwsIJWjEY1bEl0FybMqrjDBs+/P2jxbSpH9yoPu7Luq8/E9b+4sAefelTzQ==}
     peerDependencies:
-      effect: ^4.1.5
+      effect: ^4.2.0
 
-  '@effect/sql-sqlite-node@4.1.5':
-    resolution: {integrity: sha512-eo+1W3lX/2cT3ATzjqhya/WvnhEByjG7DWfmWSPcENG04jjywV5p0eZ+COr+4nsXTMSoA9H2TdaqYWTnXNM9Qw==}
+  '@effect/sql-sqlite-node@4.2.0':
+    resolution: {integrity: sha512-nfhXkslZZESO7jrLhMCxkZLcY1ebfzOsfUL/Jv0Us9Vctw/qmSGhHEuV2ZfZqJzogHpdDnACa2berUdblZdOMw==}
     peerDependencies:
-      effect: ^4.1.5
+      effect: ^4.2.0
 
   '@electric-sql/pglite-socket@0.1.3':
     resolution: {integrity: sha512-LAciWM0M1dCL8hlsxu2venbVZcdxema0BtDfpWYVqr+Y468UADw0pFWidhKw1M8sfJ8rdLT71tjMmnirf/IZRQ==}
@@ -7095,8 +7095,8 @@ packages:
   effect@3.22.1:
     resolution: {integrity: sha512-TNoXushmPOBAjJlthF5d2QwnX2xBPEtcNJr5XKNKbRLbDvBcOYkXlYDfvGfSA0zriwLFuCll5MDtNMAdZL17PQ==}
 
-  effect@4.1.5:
-    resolution: {integrity: sha512-xyR20KhQI0vg2gD8ILUSQRTTESEYJ0JKdP+QD8J37xbwPTqXRxFM/l0+vUVD9fuSvoYruoTqyt33C4FZv1s4TQ==}
+  effect@4.2.0:
+    resolution: {integrity: sha512-F5lnrhVrAME4UWzeguo4Wi7PEKzWB9hLWa23FU1ZN5j3mY0EgJkLw0Oi+7Xu06IS+ek6Lyhop1lT3mN0+f6yvQ==}
 
   elkjs@0.11.1:
     resolution: {integrity: sha512-zxxR9k+rx5ktMwT/FwyLdPCrq7xN6e4VGGHH8hA01vVYKjTFik7nHOxBnAYtrgYUB1RpAiLvA1/U2YraWxyKKg==}
@@ -8912,20 +8912,20 @@ snapshots:
     transitivePeerDependencies:
       - '@algolia/client-search'
 
-  '@effect/sql-mysql2@4.1.5(@types/node@26.6.6)(effect@4.1.5)':
+  '@effect/sql-mysql2@4.2.0(@types/node@26.6.6)(effect@4.2.0)':
     dependencies:
-      effect: 4.1.5
+      effect: 4.2.0
       mysql2: 3.24.6(@types/node@26.6.6)
     transitivePeerDependencies:
       - '@types/node'
 
-  '@effect/sql-pg@4.1.5(effect@4.1.5)':
+  '@effect/sql-pg@4.2.0(effect@4.2.0)':
     dependencies:
-      effect: 4.1.5
+      effect: 4.2.0
 
-  '@effect/sql-sqlite-node@4.1.5(effect@4.1.5)':
+  '@effect/sql-sqlite-node@4.2.0(effect@4.2.0)':
     dependencies:
-      effect: 4.1.5
+      effect: 4.2.0
 
   '@electric-sql/pglite-socket@0.1.3(@electric-sql/pglite@0.4.3)':
     dependencies:
@@ -11013,7 +11013,7 @@ snapshots:
       '@standard-schema/spec': 1.1.0
       fast-check: 3.23.2
 
-  effect@4.1.5: {}
+  effect@4.2.0: {}
 
   elkjs@0.11.1: {}
 

@@ -8,6 +8,7 @@ import type {
 import {
 	type DialectFamily,
 	familyStatement,
+	jsonText,
 	mapRows,
 	mysqlBind,
 	mysqlResult,
@@ -20,7 +21,6 @@ import {
 import { Data, Effect, Effectable, Predicate, Stream } from "effect";
 import { SqlClient } from "effect/sql/SqlClient";
 import type { SqlError } from "effect/sql/SqlError";
-import { pgValue } from "./pg-value.js";
 
 export class NoResultError extends Data.TaggedError("NoResultError")<{
 	readonly text: string;
@@ -99,7 +99,7 @@ const compile = (
 		text,
 		values,
 		family === "postgres"
-			? pgValue
+			? jsonText
 			: family === "mysql"
 				? mysqlBind
 				: undefined,

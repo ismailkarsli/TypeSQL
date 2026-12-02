@@ -35,7 +35,13 @@
 		"@typesql/core": "workspace:*"
 	},
 	"peerDependencies": {
-		"effect": ">=4.1.3"
+		"@effect/sql-pg": ">=4.2.0",
+		"effect": ">=4.2.0"
+	},
+	"peerDependenciesMeta": {
+		"@effect/sql-pg": {
+			"optional": true
+		}
 	},
 	"devDependencies": {
 		"effect": "catalog:",

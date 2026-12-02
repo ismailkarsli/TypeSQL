@@ -128,7 +128,7 @@ const program = Effect.gen(function* () {
 		"SELECT 9007199254740993::int8 AS big, 1.25::numeric AS decimal, '\\x0102'::bytea AS bytes, '1 day 2 hours'::interval AS span, '2020-01-02'::date AS day, ARRAY[1, 2]::int8[] AS bigs, NULL::text AS absent",
 	).execOne();
 
-	// The values the driver reads are parameters too, arrays as their text.
+	// The values the driver reads are parameters too.
 	const roundTrip = yield* sql(
 		"SELECT $1::interval AS span, $2::int8[] AS bigs, $3::timestamptz[] AS times",
 		values.span,
