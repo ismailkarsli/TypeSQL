@@ -40,20 +40,20 @@ const rows = await sql(
 |---|---|---|
 | You write | SQL in `.sql` files, imported from TypeScript | SQL strings in TypeScript |
 | Types come from | a live development database, through a content mapper | the TypeScript compiler, reading your schema type |
-| Type checking needs | a running database, and `tsc --runExternalCode` | `tsc` |
-| Running queries | a preload (`--import reylo/register`) or bundler plugin, with the engine installed at runtime | `sql()` builds `{ text, values }`, and your driver sends it |
+| Type checking needs | a running database or a cached analysis of each query, and `tsc --runExternalCode` | `tsc` |
+| Running queries | a preload (`--import reylo/register`), with the engine installed at runtime, or a bundler plugin | `sql()` builds `{ text, values }`, and your driver sends it |
 | Dynamic queries | `CASE` on parameters, and JSON parameters described by a JSON Schema | [fragments](../guide/using-sql#dynamic-sql) |
-| Migrations | applied with your own tool | applied with your own tool, or [written as DDL](../guide/migrations) that the schema type follows |
-| Runtime size | a native engine of 19 MB (Linux x64, unpacked) | `@typesql/core` is tiny (under 3 kB minified and gzipped); under 5 kB with `@typesql/pg` |
-| Databases | PostgreSQL, MySQL, SQLite, DuckDB (preview) | PostgreSQL, SQLite, MySQL and MariaDB |
+| Migrations | applied with your own tool, or written and run by [Reylo Migrate](https://reylo.dev/docs/migrate) from a `schema.sql` | applied with your own tool, or [written as DDL](../guide/migrations) that the schema type follows |
+| Runtime size | a native engine of 37 MB (Linux x64, unpacked) | `@typesql/core` is tiny (under 3 kB minified and gzipped); under 5 kB with `@typesql/pg` |
+| Databases | PostgreSQL, MySQL, SQLite, ClickHouse (preview) | PostgreSQL, SQLite, MySQL and MariaDB |
 
-Sizes are for Reylo 0.7.0 and `@typesql/pg` 7.0.1. Reylo's engine is the `@reylosql/engine-linux-x64` package. TypeSQL's size is a select with a join on node-postgres, bundled with esbuild, without the driver.
+Sizes are for Reylo 0.10.0 and `@typesql/pg` 7.0.1. Reylo's engine is the `@reylosql/engine-linux-x64` package. TypeSQL's size is a select with a join on node-postgres, bundled with esbuild, without the driver.
 
 Both work out nullability from outer joins and from `WHERE` conditions that reject `NULL`.
 
 ## Choose Reylo when
 
-- You use DuckDB.
+- You use ClickHouse.
 - You want your SQL in `.sql` files.
 - You want database errors typed, with `.try()` returning `{ value }` or `{ error }`.
 - You'd rather check queries against the real database than keep a schema type in sync with it.
@@ -61,6 +61,6 @@ Both work out nullability from outer joins and from `WHERE` conditions that reje
 ## Choose TypeSQL when
 
 - You want SQL next to the code that runs it, not in a separate file.
-- You want to type-check in the editor and CI without a database running.
+- You want to type-check in the editor and CI without a running database or a cached analysis of each query.
 - You don't want a preload or bundler plugin to run your app, or the engine installed in production.
 - Some queries are built from pieces at runtime.
