@@ -1,5 +1,12 @@
 # @typesql/language-server
 
+## 1.4.10
+
+### Patch Changes
+
+- Updated dependencies:
+  - @typesql/core@10.0.0
+
 ## 1.4.9
 
 ### Patch Changes

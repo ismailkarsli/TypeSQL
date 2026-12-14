@@ -1,6 +1,6 @@
 {
 	"name": "@typesql/effect",
-	"version": "9.2.1",
+	"version": "10.0.0",
 	"description": "Run TypeSQL queries as Effects on an Effect SqlClient.",
 	"license": "MIT",
 	"repository": {

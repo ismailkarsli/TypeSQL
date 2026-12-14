@@ -1,5 +1,16 @@
 # @typesql/cli
 
+## 10.0.0
+
+### Patch Changes
+
+- Updated dependencies:
+  - @typesql/core@10.0.0
+  - @typesql/language-server@1.4.10
+  - @typesql/mysql@10.0.0
+  - @typesql/pg@10.0.0
+  - @typesql/sqlite@10.0.0
+
 ## 9.2.1
 
 ### Patch Changes

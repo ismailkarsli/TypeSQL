@@ -680,6 +680,10 @@
   dir: packages/drizzle
   intents:
     - light-lamps-build
+"@typesql/effect@10.0.0":
+  dir: packages/effect
+  intents:
+    - early-planes-try
 "@typesql/effect@8.1.0":
   dir: packages/effect
   intents:

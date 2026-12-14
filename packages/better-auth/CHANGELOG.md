@@ -1,5 +1,12 @@
 # @typesql/better-auth
 
+## 10.0.0
+
+### Patch Changes
+
+- Updated dependencies:
+  - @typesql/core@10.0.0
+
 ## 9.2.1
 
 ## 9.2.0

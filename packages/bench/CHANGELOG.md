@@ -1,5 +1,12 @@
 # @typesql/bench
 
+## 0.0.70
+
+### Patch Changes
+
+- Updated dependencies:
+  - @typesql/core@10.0.0
+
 ## 0.0.69
 
 ### Patch Changes
