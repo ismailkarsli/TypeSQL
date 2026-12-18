@@ -44,13 +44,7 @@ export const mysqlSplit = <V, R>(
 
 /** A value as mysql2 and the mariadb connector bind it. */
 export type MySqlValue =
-	| string
-	| number
-	| bigint
-	| boolean
-	| Date
-	| Buffer
-	| null;
+	string | number | bigint | boolean | Date | Buffer | null;
 
 /**
  * A value as mysql2 and the mariadb connector bind it: `sql.json(…)` is JSON
@@ -82,8 +76,7 @@ export function mysqlBind<V>(value: V): MySqlValue {
  * statements, a list of those.
  */
 export type MySqlResult =
-	| readonly unknown[]
-	| { readonly affectedRows?: number | bigint };
+	readonly unknown[] | { readonly affectedRows?: number | bigint };
 
 const isPacket = (item: unknown): item is { affectedRows?: number | bigint } =>
 	typeof item === "object" &&

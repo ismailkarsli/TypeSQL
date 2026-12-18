@@ -56,7 +56,7 @@ exports[`effect-rejection > scenario 1`] = `
         "expression": "awaited",
         "file": "app.ts",
         "line": 18,
-        "message": "Type 'Effect<{ id: number; }[], SqlError, SqlClient>' is missing the following properties from type 'Promise<{ id: number; }[]>': then, catch, [Symbol.toStringTag], finally",
+        "message": "Type 'Effect<{ id: number; }[], SqlError, SqlClient>' is missing the following properties from type 'Promise<{ id: number; }[]>': then, catch, finally, [Symbol.toStringTag]",
       },
       {
         "category": 1,

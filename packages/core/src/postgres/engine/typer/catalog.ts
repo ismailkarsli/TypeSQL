@@ -1294,9 +1294,7 @@ export type ObjectBuilders = {
 
 /** The names LookupFn finds, which an unknown name's hint picks from. */
 export type FunctionName<DB> =
-	| keyof FunctionCatalog
-	| keyof SchemaFunctions<DB>
-	| keyof PgFunctions;
+	keyof FunctionCatalog | keyof SchemaFunctions<DB> | keyof PgFunctions;
 
 /**
  * The name a call is looked up by: `s.f` for a schema-qualified call when

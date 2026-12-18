@@ -1081,18 +1081,7 @@ type MariaGreatest<A extends readonly ColInfo[]> =
 			: never;
 
 type TimeSpec =
-	| "H"
-	| "h"
-	| "I"
-	| "i"
-	| "k"
-	| "l"
-	| "p"
-	| "r"
-	| "S"
-	| "s"
-	| "T"
-	| "f";
+	"H" | "h" | "I" | "i" | "k" | "l" | "p" | "r" | "S" | "s" | "T" | "f";
 type DateSpec =
 	| "Y"
 	| "y"

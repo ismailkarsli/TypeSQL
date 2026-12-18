@@ -4,8 +4,7 @@ export type ColInfo = { readonly type: string; readonly nullable: boolean };
 export type ColMap = { readonly [name: string]: ColInfo };
 
 type ColEntry =
-	| { readonly n: string; readonly t: ColInfo }
-	| { readonly star: ColMap };
+	{ readonly n: string; readonly t: ColInfo } | { readonly star: ColMap };
 export type Cols = readonly ColEntry[];
 
 export type ScopeItem = {

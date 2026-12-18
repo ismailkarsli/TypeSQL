@@ -1,9 +1,7 @@
 export interface ColumnTypes {}
 
 export type TypeName =
-	| Extract<keyof ColumnTypes, string>
-	| `${string}[]`
-	| (string & {});
+	Extract<keyof ColumnTypes, string> | `${string}[]` | (string & {});
 
 export type ColDesc = {
 	readonly type: string;

@@ -959,10 +959,7 @@ type SpecialValueFunction =
 	| "system_user";
 
 type PrecisionValueFunction =
-	| "current_timestamp"
-	| "current_time"
-	| "localtime"
-	| "localtimestamp";
+	"current_timestamp" | "current_time" | "localtime" | "localtimestamp";
 
 type ParseSpecialValue<T extends Toks, W extends string, I extends number> =
 	T[Next<I>] extends OpTok<"(">

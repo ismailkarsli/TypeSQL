@@ -105,10 +105,7 @@ export type MariaDbMigration<Base = {}> = MigrationContext<
 >;
 
 export type AnyMigrationContext =
-	| PostgresMigration
-	| SqliteMigration
-	| MySqlMigration
-	| MariaDbMigration;
+	PostgresMigration | SqliteMigration | MySqlMigration | MariaDbMigration;
 
 type MissingSchemaError = SqlError<
 	"the previous migration's up() does not return its migration context, so its schema is unknown; end it with `return db`",

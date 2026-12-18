@@ -89,22 +89,14 @@ type FloatPrecision<T extends Toks, I extends number> =
 			: Expected<"precision", T, Next<I>>
 		: Ok<"float8", I>;
 type SmallFloat =
-	| Exclude<Digit, "0">
-	| `1${Digit}`
-	| `2${"0" | "1" | "2" | "3" | "4"}`;
+	Exclude<Digit, "0"> | `1${Digit}` | `2${"0" | "1" | "2" | "3" | "4"}`;
 type BigFloat =
 	| `2${"5" | "6" | "7" | "8" | "9"}`
 	| `${"3" | "4"}${Digit}`
 	| `5${"0" | "1" | "2" | "3"}`;
 
 type ColNameTypeWord =
-	| "bigint"
-	| "boolean"
-	| "int"
-	| "integer"
-	| "json"
-	| "real"
-	| "smallint";
+	"bigint" | "boolean" | "int" | "integer" | "json" | "real" | "smallint";
 
 type QualifiedTail<T extends Toks, First extends string, I extends number> =
 	EatOp<T, I, "."> extends never

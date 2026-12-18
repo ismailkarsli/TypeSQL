@@ -72,12 +72,6 @@ export const JOIN_KEYWORDS = [
 type JoinKeyword = (typeof JOIN_KEYWORDS)[number];
 
 export type NotBareAlias =
-	| Reserved
-	| JoinKeyword
-	| "glob"
-	| "like"
-	| "match"
-	| "regexp"
-	| "indexed";
+	Reserved | JoinKeyword | "glob" | "like" | "match" | "regexp" | "indexed";
 
 export type NotTableAlias = Reserved | JoinKeyword | "indexed";

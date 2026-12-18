@@ -15,9 +15,7 @@ export interface DrizzleDatabase {
 }
 
 type AnyDatabase =
-	| DrizzleDatabase
-	| DrizzleSqliteDatabase
-	| DrizzleMysqlDatabase;
+	DrizzleDatabase | DrizzleSqliteDatabase | DrizzleMysqlDatabase;
 
 // Drizzle's SQLite databases have all() and run(); its PostgreSQL ones don't.
 export const isSqliteDatabase = (
@@ -108,13 +106,7 @@ const ARRAY_PARSERS = new Map<number, (text: string) => Date | string>([
 
 /** A value written as an element of an array literal. */
 type Literal =
-	| string
-	| number
-	| bigint
-	| boolean
-	| Date
-	| null
-	| readonly Literal[];
+	string | number | bigint | boolean | Date | null | readonly Literal[];
 
 const isList = (value: Literal): value is readonly Literal[] =>
 	Array.isArray(value);

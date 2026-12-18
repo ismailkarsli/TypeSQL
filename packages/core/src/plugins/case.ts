@@ -117,12 +117,7 @@ type MethodOf<O> = {
 
 /** A type that takes every JSON value, such as a recursive JSON type, has no keys of its own. */
 type AnyJson =
-	| string
-	| number
-	| boolean
-	| null
-	| AnyJson[]
-	| { [key: string]: AnyJson };
+	string | number | boolean | null | AnyJson[] | { [key: string]: AnyJson };
 
 /**
  * Arrays use `T[]`, which TypeScript defers, and only tuples a mapped type,

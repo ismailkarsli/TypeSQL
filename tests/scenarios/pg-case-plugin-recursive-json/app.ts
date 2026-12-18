@@ -4,12 +4,7 @@ import { createSql } from "@typesql/pg";
 import { Pool } from "pg";
 
 type JSONType =
-	| string
-	| number
-	| boolean
-	| null
-	| JSONType[]
-	| { [key: string]: JSONType };
+	string | number | boolean | null | JSONType[] | { [key: string]: JSONType };
 // Recursive, but not every JSON value fits it: its keys are still renamed.
 type Expr = string | Expr[] | { op_name: string; arg_list: Expr[] };
 interface DB {

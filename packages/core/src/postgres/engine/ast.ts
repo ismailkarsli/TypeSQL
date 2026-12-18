@@ -703,9 +703,4 @@ export type DdlStmt =
 	| CloseCursor;
 
 export type Stmt =
-	| SelectStmt
-	| InsertStmt
-	| UpdateStmt
-	| DeleteStmt
-	| MergeStmt
-	| DdlStmt;
+	SelectStmt | InsertStmt | UpdateStmt | DeleteStmt | MergeStmt | DdlStmt;

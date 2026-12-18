@@ -361,9 +361,4 @@ export type NotBareAlias =
 	| "offset";
 
 export type NotTableAlias =
-	| Reserved
-	| JoinKeyword
-	| "returning"
-	| "lateral"
-	| "window"
-	| "offset";
+	Reserved | JoinKeyword | "returning" | "lateral" | "window" | "offset";

@@ -767,12 +767,7 @@ type ParseTableElements<
 				: ParseColumnDef<T, I, TN>;
 
 type ConstraintStart =
-	| "constraint"
-	| "primary"
-	| "unique"
-	| "check"
-	| "foreign"
-	| "not";
+	"constraint" | "primary" | "unique" | "check" | "foreign" | "not";
 type IsConstraintStart<T extends Toks, I extends number> =
 	T[I] extends WordTok<ConstraintStart>
 		? true

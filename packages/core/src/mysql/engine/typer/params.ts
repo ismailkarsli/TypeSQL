@@ -232,8 +232,7 @@ type BothSlot<K> = K extends boolean
 	: Info<"double", false>;
 
 type FixedPair<L extends Expr, R extends Expr, C extends MyCtx, T> =
-	| Slot<L, C, T>
-	| Slot<R, C, T>;
+	Slot<L, C, T> | Slot<R, C, T>;
 export type Slot<E, C extends MyCtx, T> = E extends unknown
 	? [ParamN<E>] extends [never]
 		? ParamsOfExpr<E, C>

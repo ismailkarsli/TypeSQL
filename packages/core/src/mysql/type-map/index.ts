@@ -111,13 +111,7 @@ export interface DateStringsTypeMap
 export type TypeMap = { readonly [mysqlType: string]: unknown };
 
 export type Bindable =
-	| string
-	| number
-	| bigint
-	| boolean
-	| Date
-	| Uint8Array
-	| null;
+	string | number | bigint | boolean | Date | Uint8Array | null;
 
 /** Values parameters accept besides the read type of their column. */
 export interface DefaultParamTypeMap {

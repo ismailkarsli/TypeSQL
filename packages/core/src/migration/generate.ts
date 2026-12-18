@@ -1,4 +1,4 @@
-import type { Checker, Type } from "typescript/sync";
+import type { Checker, Project, Type } from "typescript/sync";
 import {
 	propertyKey as key,
 	RESERVED_KEYS,
@@ -9,9 +9,6 @@ import { DIALECTS, type DialectName } from "./dialects/index.js";
 import { ADD_CORE, migrationFiles } from "./files.js";
 
 type Sync = typeof import("typescript/sync");
-type Project = NonNullable<
-	ReturnType<InstanceType<Sync["Snapshot"]>["getDefaultProjectForFile"]>
->;
 
 const notComputed = (what: string) =>
 	`TypeScript could not compute ${what}; run tsc on the migrations to see why`;
